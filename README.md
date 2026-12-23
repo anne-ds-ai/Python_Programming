@@ -5,8 +5,8 @@
 This repository presents curated Python theory and practice inspired from *Python Programming*, *Data Science*, *Computer Science*, *AI in Medicine*, and *Bioinformatics Algorithm*, with applications in diverse scientific computing domains. 
 
 
-| Python Basics | Python Advance | Data Structure | [Artificial Intelligence](https://github.com/SciComp8/Python_Programming/tree/main/Artificial_Intelligence) | 
-|----------|----------|----------|----------|
+| Basics | More Advanced | Data Structure | [Artificial Intelligence](https://github.com/SciComp8/Python_Programming/tree/main/Artificial_Intelligence) | Common Cases
+|----------|----------|----------|----------|----------|
 | [What's inside the computer machine?]() | [Argument](Utilities/Function/Argument.py) [kwargs](Utilities/Function/**kwargs.py) | [String](Utilities/String) | [Convolutional Neural Network](Artificial_Intelligence/AI_Medicine/Programing_Assignment3.ipynb) | 
 | [Python Overview](Python_Overview.ipynb) | [Decorator](Utilities/Decorator.py) | [List](Utilities/List) | [Recurrent Neural Network](Artificial_Intelligence/AI_Medicine/Recurrent_Neural_Network.ipynb) [Transformer](Artificial_Intelligence/Build_Transformer.py) | 
 | [Learn Errors and Warnings Hard](*Learn_Error_Warning.md) | [Generator](Utilities/Generator.py) | [Dictionary](Utilities/Dictionary) | [Autoencoder](Artificial_Intelligence/AI_Medicine/Autoencoder) | 
