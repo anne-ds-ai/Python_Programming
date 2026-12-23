@@ -265,24 +265,26 @@ These errors occur when an operation is performed on incompatible data types (e.
 - https://docs.python.org/3/tutorial/errors.html
 
 # Handle errors
-## Method 1: `try-except-else` or `try-except`
+## Method 1: `try-except` or `try-except-else`
+### Case 0:
+  ```python
+  def cubic(number): 
+      """Returns the cubic of a number."""
+      try: 
+          return number ** 3
+          print("The cubic of this number is", number ** 3)
+      except:
+          print("The number you've input must be an int or float.")
+          
+  cubic('hello')
+  ```
 ### Case 1:
   ```python
   def cubic(number): 
       """Returns the cubic of a number."""
       try: 
           return number ** 3
-      except:
-          print("The number you've input must be an int or float.")
-          
-  cubic('hello')
-  ```
-### Case 1.1:
-  ```python
-  def cubic(number): 
-      """Returns the cubic of a number."""
-      try: 
-          return number ** 3
+          print("The cubic of this number is", number ** 3)
       except TypeError: # Allow other errors except TypeError pass through
           print("The number you've input must be an int or float.")
           
