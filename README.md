@@ -1,4 +1,4 @@
-# Art of Python
+# Python Art
 
 *Last updated: 23 Dec 2026*
 
