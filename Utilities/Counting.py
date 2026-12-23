@@ -1,5 +1,5 @@
 """
-Count the number of charcaters/uppercase and lowercase letters/digits/spaces/special characters in a user's input
+Count the number of characters/uppercase and lowercase letters/digits/spaces/special characters in a user's input
 """
 user_input = input("Enter a string: ")
 
