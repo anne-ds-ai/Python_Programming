@@ -85,7 +85,7 @@ element_counter(list2)
 plot_most_common_element(element_counter(list2))
 
 """
-Case 4
+Count how often an element is in a list of dictionaries using a dictionary output format 
 """
 def sum_counters(counters):
     return sum(counters, Counter())
@@ -99,7 +99,7 @@ print(result_counter)
 # Counter({'banana': 7, 'apple': 5, 'date': 5, 'elderberry': 5, 'cherry': 1})
 
 """
-Case 5
+Count the words selected by the first character
 """
 from collections import Counter
 
