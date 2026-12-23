@@ -38,11 +38,11 @@ print("Spaces:", space_count)
 print("Special characters:", special_count)
 
 
-from collections import Counter
 
 """
-Case 1
+Count how often an element is in a list using a dictionary output format 
 """
+from collections import Counter
 list1 = ['a', 'a', 'b']
 list1_freq = Counter(list1)
 print(list1_freq)
@@ -51,7 +51,7 @@ print(list1_freq['a'])
 # 2
 
 """
-Case 2
+Count how often an element is in a list using a tuple output format 
 """
 list2 = ['a', 'a', 'b', 'c', 'a', 'a', 'd', 'c', 100]
 list2_freq = Counter(list2)
@@ -61,14 +61,14 @@ list2_freq.most_common(3)
 # [('a', 4), ('c', 2), ('b', 1)]
 
 """
-Case 3
+Visualize the frequency of elements
 """
 def element_counter(obj, n_most_common=3):
   counter_obj = Counter(obj)
   top_elements = counter_obj.most_common(n_most_common)
   return top_elements
 
-# Visualize the frequency of most common elements
+# Visualize the frequency of elements
 import matplotlib.pyplot as plt
 
 def plot_most_common_element(top_elements):
